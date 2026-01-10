@@ -1,4 +1,4 @@
-# <img width="911" height="111" alt="flamingtext_com-38465571315" src="https://github.com/user-attachments/assets/8bcf1091-0e9f-4de1-8293-b5c843da052c" />
+# <img width="911" height="111" alt="mustafa-code-95.png" />
 
 Ich arbeite gerade an einen Projekt auf ***`Python!`***
 

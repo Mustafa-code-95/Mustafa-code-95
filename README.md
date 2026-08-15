@@ -1,6 +1,6 @@
 <img width="806" height="70" alt="grafik" src="https://github.com/user-attachments/assets/0378d975-967d-459c-938d-a2e62b38d32c" />
 
-Ich arbeite gerade an einen Projekt auf ***`Python!`***
+Ich arbeite gerade an einen Projekt auf ***`C!`***
 
 Ich benutze oft die programmiersprachen **`Python`** und **`C/C++`** aber am meisten benutze ich **`Python`**
 
